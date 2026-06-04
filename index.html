@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Phishing Detector</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <p class="eyebrow">Cybersecurity Portfolio Project</p>
+      <h1>AI Phishing Detector</h1>
+      <p>
+        Paste a suspicious email below to analyze phishing risk based on common social engineering patterns,
+        suspicious links, urgency, credential requests, and financial language.
+      </p>
+    </section>
+
+    <section class="card">
+      <label for="emailInput">Email content</label>
+      <textarea id="emailInput" placeholder="Paste the email subject and body here..."></textarea>
+
+      <div class="actions">
+        <button id="analyzeBtn">Analyze Email</button>
+        <button id="sampleBtn" class="secondary">Load Sample</button>
+        <button id="clearBtn" class="secondary">Clear</button>
+      </div>
+    </section>
+
+    <section id="results" class="card hidden">
+      <h2>Analysis Result</h2>
+      <div class="score-row">
+        <div>
+          <p class="small-label">Risk score</p>
+          <p id="riskScore" class="score">0%</p>
+        </div>
+        <div>
+          <p class="small-label">Risk level</p>
+          <p id="riskLevel" class="badge">Low</p>
+        </div>
+      </div>
+
+      <h3>Detected warning signs</h3>
+      <ul id="findings"></ul>
+
+      <h3>Recommendation</h3>
+      <p id="recommendation"></p>
+    </section>
+
+    <footer>
+      <p>
+        This tool is a beginner cybersecurity demo. It does not replace a full enterprise email security platform.
+      </p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
